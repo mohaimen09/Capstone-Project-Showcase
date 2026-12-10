@@ -1,4 +1,4 @@
-# Enquiro — Multi-Agent AI Research Platform
+# Enquiro - Multi-Agent AI Research Platform
 
 > **From a raw research idea to an exportable academic paper draft, guided by a team of specialized AI agents.**
 
